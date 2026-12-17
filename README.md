@@ -14,10 +14,12 @@ Open source contributor:
 
 Also built:
 - [Roomy](https://useroomy.app/): an iPhone app that shrinks your video library and clears duplicates and old screenshots, all on the device (App Store privacy label: Data Not Collected)
-- [QGrid](https://github.com/Q-Mobile/QGrid): the missing SwiftUI collection view (1.6k ★)
-- [Model2App](https://github.com/Q-Mobile/Model2App): turns a Swift data model into a working CRUD app
+- [CenoMapka](https://cenomapka.pl/): property transaction prices on a map of Poland (iOS and Android)
 - [QDesigner](https://apps.apple.com/us/app/qdesigner/id1500810470): an iPad app for designing SwiftUI screens, with live preview on the device
 - [AR Search](https://apps.apple.com/us/app/ar-search/id1460715687): on-device text recognition with the camera, since 2019
-- [CenoMapka](https://cenomapka.pl/): property transaction prices on a map of Poland (iOS and Android)
+
+Earlier open source:
+- [QGrid](https://github.com/Q-Mobile/QGrid): the missing SwiftUI collection view (1.6k ★)
+- [Model2App](https://github.com/Q-Mobile/Model2App): turns a Swift data model into a working CRUD app
 
 I take on on-device AI and iOS projects through my company, Q Mobile, from a feasibility sprint or audit to a full rollout. → [LinkedIn](https://www.linkedin.com/in/karolkulesza/)
