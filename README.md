@@ -13,6 +13,7 @@ Open source contributor:
 - [e2e](https://github.com/e2e-inc/e2e) (15k ★), top-10 contributor: an end-to-end testing framework for web, mobile and desktop apps
 
 Also built:
+- [Roomy](https://useroomy.app/): an iPhone app that shrinks your video library and clears duplicates and old screenshots, all on the device (App Store privacy label: Data Not Collected)
 - [QGrid](https://github.com/Q-Mobile/QGrid): the missing SwiftUI collection view (1.6k ★)
 - [Model2App](https://github.com/Q-Mobile/Model2App): turns a Swift data model into a working CRUD app
 - [QDesigner](https://apps.apple.com/us/app/qdesigner/id1500810470): an iPad app for designing SwiftUI screens, with live preview on the device
